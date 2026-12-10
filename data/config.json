@@ -1,4 +1,6 @@
 {
+  "siteTitle": "Phòng truyền thống số",
+  "slogan": "Lưu giữ truyền thống – Tiếp nối tự hào –  Vững bước tương lai",
   "unit": "Điện lực Sìn Hồ",
   "company": "",
   "logo": "media/logo.png",
@@ -49,8 +51,6 @@
     "artifacts": "",
     "library": ""
   },
-  "siteTitle": "Phòng truyền thống số",
-  "slogan": "Lưu giữ truyền thống – Tiếp nối tự hào",
   "stories": [
     {
       "id": "awards",
