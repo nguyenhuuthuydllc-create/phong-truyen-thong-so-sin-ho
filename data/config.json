@@ -1,0 +1,155 @@
+{
+  "unit": "Điện lực Sìn Hồ",
+  "company": "",
+  "logo": "media/logo.png",
+  "music": "",
+  "narration": "",
+  "scenes": [
+    {
+      "image": "",
+      "video": "",
+      "title": "Hành trình thắp sáng",
+      "accent": "vùng cao",
+      "desc": "Lưu giữ truyền thống – Tiếp nối tự hào. Khám phá câu chuyện của Điện lực Sìn Hồ.",
+      "label": "Giới thiệu đơn vị"
+    },
+    {
+      "image": "",
+      "video": "",
+      "title": "Đoàn kết tạo nên",
+      "accent": "sức mạnh",
+      "desc": "Những khoảnh khắc gắn kết và nỗ lực của tập thể Điện lực Sìn Hồ.",
+      "label": "Tập thể đơn vị"
+    },
+    {
+      "image": "",
+      "video": "",
+      "title": "Tận tâm trên từng",
+      "accent": "đường dây",
+      "desc": "Những khoảnh khắc lao động của người thợ điện vùng cao.",
+      "label": "Người thợ điện"
+    },
+    {
+      "image": "",
+      "video": "",
+      "title": "Lan tỏa yêu thương",
+      "accent": "vì cộng đồng",
+      "desc": "Đồng hành cùng người dân và các em học sinh trên địa bàn.",
+      "label": "Điện lực với cộng đồng"
+    }
+  ],
+  "covers": {
+    "overview": "",
+    "history": "",
+    "awards": "",
+    "people": "",
+    "workers": "",
+    "community": "",
+    "films": "",
+    "artifacts": "",
+    "library": ""
+  },
+  "siteTitle": "Phòng truyền thống số",
+  "slogan": "Lưu giữ truyền thống – Tiếp nối tự hào",
+  "stories": [
+    {
+      "id": "awards",
+      "k": "THÀNH TÍCH",
+      "t": "Những thành tích đáng tự hào",
+      "d": "Lưu giữ những dấu ấn thi đua và đóng góp của tập thể."
+    },
+    {
+      "id": "workers",
+      "k": "NGƯỜI THỢ ĐIỆN",
+      "t": "Tận tâm trên từng đường dây",
+      "d": "Những khoảnh khắc lao động nơi vùng cao."
+    },
+    {
+      "id": "community",
+      "k": "VÌ CỘNG ĐỒNG",
+      "t": "Đồng hành, sẻ chia và lan tỏa",
+      "d": "Những hoạt động hướng về người dân và học sinh."
+    }
+  ],
+  "heritage": {
+    "overviewTitle": "Điện lực Sìn Hồ – Hành trình thắp sáng vùng cao",
+    "overviewIntro": "Gắn bó với vùng cao Sìn Hồ, những người thợ điện luôn nỗ lực trong công tác quản lý vận hành, kinh doanh và phục vụ khách hàng. Phòng truyền thống số là nơi lưu giữ những hình ảnh, câu chuyện và dấu ấn của tập thể qua các thời kỳ.",
+    "overviewQuote": "Lưu giữ truyền thống – Tiếp nối tự hào",
+    "factsTitle": "Điện lực Sìn Hồ qua những con số",
+    "leadersTitle": "Các thế hệ lãnh đạo",
+    "historyTitle": "Dòng thời gian truyền thống",
+    "historyIntro": "Mỗi mốc thời gian là một câu chuyện. Khám phá những dấu ấn được lưu giữ qua tư liệu của đơn vị.",
+    "leadersNote": "Đang sưu tầm hồ sơ về các thế hệ lãnh đạo. Thông tin sẽ được bổ sung sau khi đối chiếu tài liệu.",
+    "factsNote": "Số liệu sẽ được bổ sung theo báo cáo và thời điểm thống kê đã xác nhận.",
+    "facts": [],
+    "leaders": []
+  },
+  "storyPages": {
+    "people": {
+      "kicker": "VINH DANH CON NGƯỜI",
+      "title": "Những con người làm nên truyền thống",
+      "intro": "Trân trọng những đóng góp của mỗi cá nhân và tập thể. Từ tinh thần đoàn kết đến những nỗ lực trong công việc, mỗi dấu ấn đều đáng được lưu giữ.",
+      "quote": "Đoàn kết – Trách nhiệm – Tận tâm",
+      "feature": "",
+      "groups": {
+        "individual": "Cá nhân tiêu biểu",
+        "team": "Tập thể tiêu biểu",
+        "innovation": "Sáng kiến và gương tận tâm"
+      }
+    },
+    "workers": {
+      "kicker": "PHÓNG SỰ ẢNH",
+      "title": "Tận tâm trên từng đường dây",
+      "intro": "Những câu chuyện nghề điện được kể qua các hình ảnh lao động thực tế, từ công việc ngoài hiện trường đến hành trình vận chuyển thiết bị qua địa hình vùng cao.",
+      "quote": "Mỗi bức ảnh – Một câu chuyện nghề",
+      "feature": "",
+      "groups": {
+        "daily": "Công việc hằng ngày",
+        "field": "Công tác hiện trường",
+        "journey": "Chuyện nghề vùng cao"
+      }
+    },
+    "community": {
+      "kicker": "LAN TỎA YÊU THƯƠNG",
+      "title": "Đồng hành, sẻ chia và lan tỏa",
+      "intro": "Lưu giữ những khoảnh khắc người thợ điện đồng hành cùng khách hàng, học sinh và cộng đồng trên địa bàn.",
+      "quote": "Gắn kết bằng những việc làm thiết thực",
+      "feature": "",
+      "groups": {
+        "customer": "Tri ân khách hàng",
+        "social": "An sinh xã hội",
+        "school": "Đồng hành cùng học sinh"
+      }
+    }
+  },
+  "museum35": {
+    "cinema": {
+      "kicker": "RẠP CHIẾU PHIM SỐ",
+      "title": "Những thước phim lưu giữ thời gian",
+      "intro": "Khám phá hình ảnh Sìn Hồ, những câu chuyện nghề điện và phim tư liệu của đơn vị.",
+      "quote": "Mỗi thước phim – Một dấu ấn được lưu giữ",
+      "playlistTitle": "Danh sách phim",
+      "feature": ""
+    },
+    "artifact": {
+      "kicker": "BẢO TÀNG HIỆN VẬT NGHỀ ĐIỆN",
+      "title": "Hiện vật kể chuyện",
+      "intro": "Từ những dụng cụ quen thuộc đến các thiết bị qua từng thời kỳ, lưu giữ ký ức và dấu ấn đổi mới của nghề điện.",
+      "quote": "Gìn giữ ký ức – Trân trọng giá trị của nghề",
+      "note": "Các hình vẽ trong tủ là minh họa, chưa phải hiện vật thực tế của đơn vị. Hồ sơ và ảnh gốc sẽ được bổ sung sau khi xác minh.",
+      "groups": {
+        "meter": "Công tơ cơ",
+        "insulator": "Sứ cách điện",
+        "tools": "Dụng cụ nghề điện",
+        "log": "Sổ ghi chỉ số",
+        "measure": "Thiết bị đo lường",
+        "digital": "Công tơ điện tử"
+      }
+    },
+    "slideSeconds": 8,
+    "tourIntro": "Giữa đại ngàn Tây Bắc, những người thợ điện bền bỉ mang ánh sáng đến bản làng. Xin kính mời quý vị cùng khám phá Phòng truyền thống số. Lưu giữ truyền thống, tiếp nối tự hào."
+  },
+  "hall36": {
+    "feature": ""
+  }
+}

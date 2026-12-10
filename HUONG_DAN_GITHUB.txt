@@ -1,0 +1,11 @@
+V3.7.2 – THỬ NGHIỆM TRỰC TUYẾN (KHÔNG CẦN BAT/PYTHON)
+1. Giải nén bộ ZIP vào thư mục riêng và giữ nguyên cấu trúc.
+2. Tạo repository thử nghiệm công khai riêng trên GitHub, chỉ sử dụng khi được phép.
+3. Upload nội dung trong thư mục giải nén (không upload ZIP). Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Mở địa chỉ Pages được GitHub cấp; nối thêm admin.html để thử biên tập.
+5. Trang admin.html công khai, không có đăng nhập; chỉ chỉnh bản nháp cục bộ, không tự ghi lên GitHub. Không nhập thông tin mật, token hoặc tư liệu chưa được duyệt.
+6. Trong admin, chọn thư mục website đã giải nén qua Kho tệp & nhập ảnh. Lưu từng biểu mẫu rồi Ghi 2 file dữ liệu vào thư mục. Upload các tệp media mới cùng data/config.json và data/records.json vào đúng thư mục trên GitHub. Nếu không cấp quyền ghi, xuất JSON và sao chép media thủ công. Media mới lưu cục bộ có thể chưa xem được qua trang trực tuyến trước khi upload.
+7. Sau khi Pages triển khai lại, kiểm tra trang khách trong cửa sổ InPrivate/Incognito. Bản nháp trên trình duyệt quản trị có thể khác dữ liệu công bố; sao lưu trước khi xóa bản nháp. Không làm việc đồng thời trên nhiều bản nháp.
+8. Sao lưu nguyên thư mục (media và data); không ghi đè data/media bằng bộ khung sạch khi nâng cấp mã nguồn.
+9. Khi công bố chính thức, tách công cụ quản trị khỏi website khách hoặc triển khai xác thực thích hợp. Không coi việc ẩn liên kết admin là bảo mật.
+Bộ này không chứa ảnh/video thử nghiệm, chỉ có logo và khung giao diện. Chưa kiểm thử trực tuyến trên repository của đơn vị.
