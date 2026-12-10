@@ -16,7 +16,7 @@
       "label": "Giới thiệu đơn vị"
     },
     {
-      "image": "",
+      "image": "media/hinh-anh/1796782687910-1181886771081951473-11818867-97851a28-5df5-436d-9d2f-bada25c2343d.webp",
       "video": "",
       "title": "Đoàn kết tạo nên",
       "accent": "sức mạnh",
@@ -151,5 +151,8 @@
   },
   "hall36": {
     "feature": ""
+  },
+  "home36": {
+    "welcome": "CHÀO MỪNG QUÝ KHÁCH"
   }
 }
