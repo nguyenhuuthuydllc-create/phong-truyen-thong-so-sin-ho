@@ -1,5 +1,17 @@
 [
   {
+    "id": "r8ded6830-06e5-40e2-b98f-06c583184a73",
+    "section": "films",
+    "type": "video",
+    "title": "Hiểu đồng nghiệp",
+    "description": "",
+    "date": "",
+    "place": "",
+    "source": "",
+    "group": "",
+    "url": "https://drive.google.com/file/d/1E8l_8i14sSIlkRQGOt0Wi01ZBap_L1jj/view?usp=drive_link"
+  },
+  {
     "id": "r40b46e18-b776-4538-ad6f-ce42db69d0a2",
     "section": "history",
     "type": "image",
@@ -38,15 +50,45 @@
     ]
   },
   {
-    "id": "r8ded6830-06e5-40e2-b98f-06c583184a73",
-    "section": "films",
-    "type": "video",
-    "title": "Hiểu đồng nghiệp",
-    "description": "",
+    "id": "r7c91f628-5592-408a-9250-8f57f2d9ed0b",
+    "section": "workers",
+    "type": "image",
+    "title": "Băng rừng, lội suối đảm bảo cấp điện an toàn, liên tục",
+    "description": "Trong điều kiện địa hình hiểm trở, thời tiết diễn biến phức tạp, nhân viên Điện lực Sìn Hồ vẫn không quản khó khăn, vượt suối, băng rừng để kiểm tra, xử lý và đảm bảo vận hành an toàn hệ thống điện trên địa bàn.\n     Những cung đường gập ghềnh, những đoạn suối nước chảy xiết hay khu vực đồi núi xa xôi không làm chùn bước lực lượng công nhân điện lực. Với tinh thần trách nhiệm và sự tận tụy, anh em luôn nỗ lực có mặt kịp thời tại hiện trường để kiểm tra lưới điện, xử lý sự cố, đảm bảo dòng điện được duy trì ổn định phục vụ nhân dân.\n     Hình ảnh những người công nhân áo cam lội suối, băng qua ruộng nương giữa núi rừng là minh chứng rõ nét cho tinh thần “vượt khó để giữ sáng dòng điện quê hương”, góp phần phục vụ phát triển kinh tế - xã hội và đời sống sinh hoạt của người dân trên địa bàn.",
     "date": "",
     "place": "",
     "source": "",
     "group": "",
-    "url": "https://drive.google.com/file/d/1E8l_8i14sSIlkRQGOt0Wi01ZBap_L1jj/view?usp=drive_link"
+    "url": "https://jkkxgihyezhtsggnqqci.supabase.co/storage/v1/object/public/heritage-media/92d2e029-7aac-47f1-80ac-e62f2c7ce1fd/hinh-anh/z7859628200124-4739fa42f4ed7f3b51b2ef36b19-99020932-c59f-48fb-883f-ee772147adc3.jpg"
+  },
+  {
+    "id": "r0e269a1d-03e2-43e4-ac17-0b07959d652e",
+    "section": "history",
+    "type": "image",
+    "title": "Tọa đàm chào mừng Ngày Phụ nữ Việt Nam 20/10",
+    "description": "Nhân dịp kỷ niệm Ngày Phụ nữ Việt Nam 20/10, Điện lực Sìn Hồ tổ chức chương trình tọa đàm nhằm gửi lời chúc mừng, tri ân những đóng góp của nữ cán bộ, nhân viên, người lao động trong quá trình xây dựng và phát triển đơn vị.\n     Trong không khí vui tươi, ấm áp, Ban lãnh đạo, Ban Chấp hành Công đoàn cùng cán bộ, nhân viên Điện lực Sìn Hồ đã dành những lời chúc tốt đẹp tới chị em phụ nữ trong đơn vị. Đây cũng là dịp để cùng giao lưu, chia sẻ, tạo không khí đoàn kết, gắn bó trong tập thể.\n     Trong công việc hằng ngày, nữ cán bộ, nhân viên Điện lực Sìn Hồ luôn nỗ lực hoàn thành nhiệm vụ, phát huy tinh thần trách nhiệm, sự tận tâm và chủ động trong từng vị trí công tác; đồng thời tích cực tham gia các hoạt động phong trào, góp phần vào kết quả chung của đơn vị.\n     Thông qua chương trình, Điện lực Sìn Hồ mong muốn tiếp tục tạo môi trường làm việc đoàn kết, bình đẳng và sẻ chia, để chị em phát huy năng lực, tự tin, sáng tạo và hoàn thành tốt nhiệm vụ được giao.\n     Nhân Ngày Phụ nữ Việt Nam 20/10, xin gửi tới chị em Điện lực Sìn Hồ lời chúc mạnh khỏe, hạnh phúc, luôn tỏa sáng theo cách riêng của mình và gặt hái nhiều thành công trong công việc, cuộc sống.",
+    "date": "20/10/2026",
+    "place": "",
+    "source": "",
+    "group": "",
+    "url": "https://jkkxgihyezhtsggnqqci.supabase.co/storage/v1/object/public/heritage-media/92d2e029-7aac-47f1-80ac-e62f2c7ce1fd/hinh-anh/1-3455894b-7c63-41d8-8ab0-48c3259a2fac.jpg",
+    "album": [
+      {
+        "url": "https://jkkxgihyezhtsggnqqci.supabase.co/storage/v1/object/public/heritage-media/92d2e029-7aac-47f1-80ac-e62f2c7ce1fd/hinh-anh/1-3455894b-7c63-41d8-8ab0-48c3259a2fac.jpg",
+        "caption": ""
+      },
+      {
+        "url": "https://jkkxgihyezhtsggnqqci.supabase.co/storage/v1/object/public/heritage-media/92d2e029-7aac-47f1-80ac-e62f2c7ce1fd/hinh-anh/2-b2e57e03-d8db-4c3a-9350-c2be8c50efab.jpg",
+        "caption": ""
+      },
+      {
+        "url": "https://jkkxgihyezhtsggnqqci.supabase.co/storage/v1/object/public/heritage-media/92d2e029-7aac-47f1-80ac-e62f2c7ce1fd/hinh-anh/3-737122f4-afd5-4213-a76d-ee9cdd55674a.jpg",
+        "caption": ""
+      },
+      {
+        "url": "https://jkkxgihyezhtsggnqqci.supabase.co/storage/v1/object/public/heritage-media/92d2e029-7aac-47f1-80ac-e62f2c7ce1fd/hinh-anh/4-f3b20ef9-eaa8-4900-b458-6582d1c3033d.jpg",
+        "caption": ""
+      }
+    ]
   }
 ]
