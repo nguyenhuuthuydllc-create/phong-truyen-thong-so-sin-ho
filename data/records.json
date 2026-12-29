@@ -1,5 +1,17 @@
 [
   {
+    "id": "ra420db87-8a94-4d16-8861-7bdd03ebee4e",
+    "section": "films",
+    "type": "video",
+    "title": "Giờ Trái Đất 2025: Chuyển dịch xanh - Tương lai xanh",
+    "description": "",
+    "date": "",
+    "place": "",
+    "source": "",
+    "group": "",
+    "url": "https://drive.google.com/file/d/1QQmrmsoZOPqsZTBlV0Nah9EMUeYe3RXz/view?usp=drive_link"
+  },
+  {
     "id": "r3cdfb55b-d011-4a35-ad26-23625d5838ad",
     "section": "films",
     "type": "video",
@@ -849,12 +861,13 @@
     "id": "r8ded6830-06e5-40e2-b98f-06c583184a73",
     "section": "films",
     "type": "video",
-    "title": "Hiểu đồng nghiệp",
+    "title": "Nơi dòng điện gặp khách hàng",
     "description": "",
     "date": "",
     "place": "",
     "source": "",
     "group": "",
-    "url": "https://drive.google.com/file/d/1E8l_8i14sSIlkRQGOt0Wi01ZBap_L1jj/view?usp=drive_link"
+    "url": "https://drive.google.com/file/d/1E8l_8i14sSIlkRQGOt0Wi01ZBap_L1jj/view?usp=drive_link",
+    "poster": ""
   }
 ]
